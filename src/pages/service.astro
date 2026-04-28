@@ -1,0 +1,157 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Button from '../components/ui/Button.astro';
+import SectionHeading from '../components/ui/SectionHeading.astro';
+---
+
+<Layout title="Services | Jagal Slaught">
+  <!-- Hero Section -->
+  <section class="relative h-[80vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <div class="absolute inset-0 bg-gradient-to-b from-transparent via-obsidian-carbon/60 to-obsidian-carbon"></div>
+      <img class="w-full h-full object-cover grayscale brightness-50" alt="Blacksmith hammering steel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoazt-PzepF36exRC0qZdFMEtbxmhMID4HG_LMO4ZnXZLJDci9Pv18WCV_Qa9VxNpaE_N2OqFpjN1QR31mhQ_3d2RuGF6MITy0FpCMAhh1wJmXQO0ZU_FuIpZHzuNfGJNMfB4DS2Cml7s4DyEAeIN8nykLI9HwlcsmnbOF93CAKjyULBGicTkmEu1eXgVgGX8t2SK6WcB4hi14-j1TiHXWIgnK4LtKvD1h1Ace0OiaELHC0tkNey0G2ffiLTs6qYIEvr1EZW0HDjl_"/>
+    </div>
+    <div class="relative z-10 text-center px-8">
+      <span class="font-label-category text-label-category text-crimson-light mb-4 block uppercase">PREMIUM METALCRAFT</span>
+      <h1 class="font-hero-h1 text-hero-h1 text-tempered-silver mb-8 uppercase">BEYOND THE BLADE</h1>
+      <div class="flex flex-col md:flex-row gap-4 justify-center">
+        <Button href="/contact" variant="primary">Book Service</Button>
+        <Button href="/pricing" variant="secondary">View Portfolio</Button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Cards Grid -->
+  <section class="py-section-py-desktop max-w-[1280px] mx-auto px-8">
+    <div class="mb-16">
+      <h2 class="font-section-h2 text-section-h2 text-tempered-silver mb-4 uppercase">FORGED SERVICES</h2>
+      <div class="h-1 w-24 bg-primary-container"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- Card 1 -->
+      <div class="group bg-obsidian-light border border-obsidian-lighter p-8 crimson-glow transition-all duration-500 hover:border-primary-container flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-start mb-6">
+            <span class="material-symbols-outlined text-primary-container text-4xl" data-icon="auto_awesome">auto_awesome</span>
+            <span class="font-label-category text-label-category text-silver-dim">CRAFT</span>
+          </div>
+          <h3 class="font-product-title text-product-title text-tempered-silver mb-4 uppercase">Custom Forging</h3>
+          <p class="text-slate-400 font-body-main mb-8">Bespoke blade creation using high-carbon damascus or mono-steels. Each piece is engineered for specific ergonomics and weight balance.</p>
+        </div>
+        <a href="/contact?service=custom" class="border-t border-obsidian-lighter pt-4 flex items-center text-slate-400 group-hover:text-primary-container transition-colors cursor-pointer">
+          <span class="font-label-industrial text-label-industrial">COMMISSION A BLADE</span>
+          <span class="material-symbols-outlined ml-2 text-sm" data-icon="arrow_forward">arrow_forward</span>
+        </a>
+      </div>
+      
+      <!-- Card 2 -->
+      <div class="group bg-obsidian-light border border-obsidian-lighter p-8 crimson-glow transition-all duration-500 hover:border-primary-container flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-start mb-6">
+            <span class="material-symbols-outlined text-primary-container text-4xl" data-icon="content_cut">content_cut</span>
+            <span class="font-label-category text-label-category text-silver-dim">MAINTENANCE</span>
+          </div>
+          <h3 class="font-product-title text-product-title text-tempered-silver mb-4 uppercase">Master Sharpening</h3>
+          <p class="text-slate-400 font-body-main mb-8">Hand-sharpening using progressive whetstones up to 12,000 grit. We achieve a hair-splitting edge while respecting the geometry.</p>
+        </div>
+        <a href="/contact?service=sharpening" class="border-t border-obsidian-lighter pt-4 flex items-center text-slate-400 group-hover:text-primary-container transition-colors cursor-pointer">
+          <span class="font-label-industrial text-label-industrial">SCHEDULE SHARPENING</span>
+          <span class="material-symbols-outlined ml-2 text-sm" data-icon="arrow_forward">arrow_forward</span>
+        </a>
+      </div>
+      
+      <!-- Card 3 -->
+      <div class="group bg-obsidian-light border border-obsidian-lighter p-8 crimson-glow transition-all duration-500 hover:border-primary-container flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-start mb-6">
+            <span class="material-symbols-outlined text-primary-container text-4xl" data-icon="build">build</span>
+            <span class="font-label-category text-label-category text-silver-dim">RECOVERY</span>
+          </div>
+          <h3 class="font-product-title text-product-title text-tempered-silver mb-4 uppercase">Repair & Restoration</h3>
+          <p class="text-slate-400 font-body-main mb-8">Chipped edges, broken tips, or rusted heirlooms. We breathe life back into damaged steel through heat treatment and thinning.</p>
+        </div>
+        <a href="/contact?service=repair" class="border-t border-obsidian-lighter pt-4 flex items-center text-slate-400 group-hover:text-primary-container transition-colors cursor-pointer">
+          <span class="font-label-industrial text-label-industrial">RESTORATION QUOTE</span>
+          <span class="material-symbols-outlined ml-2 text-sm" data-icon="arrow_forward">arrow_forward</span>
+        </a>
+      </div>
+      
+      <!-- Card 4 -->
+      <div class="group bg-obsidian-light border border-obsidian-lighter p-8 crimson-glow transition-all duration-500 hover:border-primary-container flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-start mb-6">
+            <span class="material-symbols-outlined text-primary-container text-4xl" data-icon="psychology">psychology</span>
+            <span class="font-label-category text-label-category text-silver-dim">KNOWLEDGE</span>
+          </div>
+          <h3 class="font-product-title text-product-title text-tempered-silver mb-4 uppercase">Consultation</h3>
+          <p class="text-slate-400 font-body-main mb-8">Metallurgical analysis and blade selection guidance for professional kitchens and tactical operations.</p>
+        </div>
+        <a href="/contact?service=consultation" class="border-t border-obsidian-lighter pt-4 flex items-center text-slate-400 group-hover:text-primary-container transition-colors cursor-pointer">
+          <span class="font-label-industrial text-label-industrial">TALK TO A SMITH</span>
+          <span class="material-symbols-outlined ml-2 text-sm" data-icon="arrow_forward">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Table -->
+  <section class="py-section-py-desktop bg-obsidian-light/30">
+    <div class="max-w-[1280px] mx-auto px-8">
+      <div class="text-center mb-16">
+        <h2 class="font-section-h2 text-section-h2 text-tempered-silver mb-4 uppercase">Industrial Rate Sheet</h2>
+        <p class="text-silver-dim font-body-main max-w-2xl mx-auto">Precision engineering at transparent pricing. All work is conducted in-house by our master bladesmiths.</p>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse">
+          <thead>
+            <tr class="border-b border-primary-container text-left">
+              <th class="py-6 px-4 font-label-industrial text-label-industrial text-tempered-silver uppercase tracking-widest whitespace-nowrap">Service Item</th>
+              <th class="py-6 px-4 font-label-industrial text-label-industrial text-tempered-silver uppercase tracking-widest min-w-[300px]">Description</th>
+              <th class="py-6 px-4 font-label-industrial text-label-industrial text-tempered-silver uppercase tracking-widest whitespace-nowrap">Turnaround</th>
+              <th class="py-6 px-4 font-label-industrial text-label-industrial text-tempered-silver uppercase tracking-widest text-right whitespace-nowrap">Price (IDR)</th>
+            </tr>
+          </thead>
+          <tbody class="text-slate-400">
+            <tr class="border-b border-obsidian-lighter hover:bg-obsidian-lighter/20 transition-colors">
+              <td class="py-8 px-4 font-product-title text-tempered-silver">Sharpening</td>
+              <td class="py-8 px-4 font-body-specs">Standard kitchen or tactical blade (up to 8"). Whetstone finish.</td>
+              <td class="py-8 px-4 font-body-specs">2-3 Days</td>
+              <td class="py-8 px-4 font-label-industrial text-right text-primary-container text-xl">150.000</td>
+            </tr>
+            <tr class="border-b border-obsidian-lighter hover:bg-obsidian-lighter/20 transition-colors">
+              <td class="py-8 px-4 font-product-title text-tempered-silver">Repair</td>
+              <td class="py-8 px-4 font-body-specs">Tip reconstruction and edge thinning for chipped blades.</td>
+              <td class="py-8 px-4 font-body-specs">5-7 Days</td>
+              <td class="py-8 px-4 font-label-industrial text-right text-primary-container text-xl">450.000+</td>
+            </tr>
+            <tr class="border-b border-obsidian-lighter hover:bg-obsidian-lighter/20 transition-colors">
+              <td class="py-8 px-4 font-product-title text-tempered-silver">Restoration</td>
+              <td class="py-8 px-4 font-body-specs">Full handle replacement, rust removal, and re-etching damascus.</td>
+              <td class="py-8 px-4 font-body-specs">14-21 Days</td>
+              <td class="py-8 px-4 font-label-industrial text-right text-primary-container text-xl">1.250.000+</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-8 text-label-category text-silver-dim text-center uppercase tracking-tighter">* custom quotes available for heavy industrial tools and katanas</p>
+    </div>
+  </section>
+
+  <!-- Warranty Section -->
+  <section class="py-section-py-desktop max-w-[1280px] mx-auto px-8">
+    <div class="bg-gradient-to-r from-obsidian-light to-obsidian-carbon border-l-4 border-primary-container p-12 flex flex-col md:flex-row items-center gap-12 relative overflow-hidden">
+      <span class="material-symbols-outlined text-[200px] text-primary-container opacity-5 absolute -right-10 -bottom-10" data-icon="shield">shield</span>
+      <div class="relative z-10 hidden md:block">
+        <span class="material-symbols-outlined text-[80px] text-primary-container" data-icon="verified_user" data-weight="fill">verified_user</span>
+      </div>
+      <div class="relative z-10">
+        <h2 class="font-section-h2 text-section-h2 text-tempered-silver mb-4 uppercase">GARANSI STRUKTURAL SEUMUR HIDUP</h2>
+        <p class="text-slate-400 font-body-main mb-6 max-w-3xl">Kami berdiri di belakang setiap pukulan palu. Jagal Slaught menjamin integritas struktural setiap bilah yang kami buat atau perbaiki selama pemilik aslinya masih menggunakannya. Jika baja kami gagal karena cacat pengerjaan, kami akan memperbaikinya atau menggantinya tanpa biaya.</p>
+        <button class="flex items-center space-x-2 text-primary-container font-label-industrial text-label-industrial uppercase hover:text-white transition-colors">
+          <span>Read Full Policy</span>
+          <span class="material-symbols-outlined" data-icon="policy">policy</span>
+        </button>
+      </div>
+    </div>
+  </section>
+</Layout>

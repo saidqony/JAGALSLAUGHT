@@ -1,0 +1,74 @@
+---
+// Navbar.astro
+const currentPath = Astro.url.pathname;
+---
+
+<nav id="main-nav" class="fixed top-0 w-full z-50 h-[72px] border-b border-transparent transition-all duration-300">
+  <div class="flex justify-between items-center px-8 max-w-[1280px] mx-auto w-full h-full">
+    <a href="/" class="text-3xl font-black text-crimson-edge tracking-tighter">JS</a>
+    
+    <!-- Desktop Nav -->
+    <div class="hidden md:flex gap-8 font-label-industrial uppercase tracking-widest text-sm items-center">
+      <a class={`pb-1 ${currentPath === '/' ? 'text-crimson-edge border-b-2 border-crimson-edge active-nav-link' : 'text-slate-400 hover:text-white transition-colors duration-300 sliding-underline'}`} href="/">Home</a>
+      <a class={`pb-1 ${currentPath === '/about' ? 'text-crimson-edge border-b-2 border-crimson-edge active-nav-link' : 'text-slate-400 hover:text-white transition-colors duration-300 sliding-underline'}`} href="/about">About</a>
+      <a class={`pb-1 ${currentPath === '/service' ? 'text-crimson-edge border-b-2 border-crimson-edge active-nav-link' : 'text-slate-400 hover:text-white transition-colors duration-300 sliding-underline'}`} href="/service">Service</a>
+      <a class={`pb-1 ${currentPath === '/pricing' ? 'text-crimson-edge border-b-2 border-crimson-edge active-nav-link' : 'text-slate-400 hover:text-white transition-colors duration-300 sliding-underline'}`} href="/pricing">Pricing</a>
+      <a class={`pb-1 ${currentPath === '/blog' ? 'text-crimson-edge border-b-2 border-crimson-edge active-nav-link' : 'text-slate-400 hover:text-white transition-colors duration-300 sliding-underline'}`} href="/blog">Blog</a>
+      <a class={`pb-1 ${currentPath === '/contact' ? 'text-crimson-edge border-b-2 border-crimson-edge active-nav-link' : 'text-slate-400 hover:text-white transition-colors duration-300 sliding-underline'}`} href="/contact">Contact</a>
+    </div>
+
+    <!-- Mobile menu button & Cart -->
+    <div class="flex items-center gap-4">
+      <button class="text-slate-400 hover:text-crimson-edge transition-colors duration-300" aria-label="Cart">
+        <span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+      </button>
+      <button id="mobile-menu-btn" class="md:hidden text-slate-400 hover:text-white" aria-label="Menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="fixed inset-0 bg-obsidian-carbon/95 z-40 flex-col items-center justify-center gap-8 hidden backdrop-blur-lg">
+  <button id="close-menu-btn" class="absolute top-6 right-8 text-white">
+    <span class="material-symbols-outlined text-3xl">close</span>
+  </button>
+  <a class="text-2xl font-label-industrial uppercase tracking-widest text-white hover:text-crimson-edge" href="/">Home</a>
+  <a class="text-2xl font-label-industrial uppercase tracking-widest text-white hover:text-crimson-edge" href="/about">About</a>
+  <a class="text-2xl font-label-industrial uppercase tracking-widest text-white hover:text-crimson-edge" href="/service">Service</a>
+  <a class="text-2xl font-label-industrial uppercase tracking-widest text-white hover:text-crimson-edge" href="/pricing">Pricing</a>
+  <a class="text-2xl font-label-industrial uppercase tracking-widest text-white hover:text-crimson-edge" href="/blog">Blog</a>
+  <a class="text-2xl font-label-industrial uppercase tracking-widest text-white hover:text-crimson-edge" href="/contact">Contact</a>
+</div>
+
+<script>
+  // Navbar scroll effect
+  const nav = document.getElementById('main-nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      nav?.classList.add('bg-obsidian-carbon/90', 'backdrop-blur-lg', 'border-obsidian-lighter', 'shadow-[0_0_15px_rgba(200,16,46,0.1)]');
+      nav?.classList.remove('border-transparent');
+    } else {
+      nav?.classList.remove('bg-obsidian-carbon/90', 'backdrop-blur-lg', 'border-obsidian-lighter', 'shadow-[0_0_15px_rgba(200,16,46,0.1)]');
+      nav?.classList.add('border-transparent');
+    }
+  });
+
+  // Mobile menu toggle
+  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+  const closeMenuBtn = document.getElementById('close-menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  mobileMenuBtn?.addEventListener('click', () => {
+    mobileMenu?.classList.remove('hidden');
+    mobileMenu?.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+  });
+
+  closeMenuBtn?.addEventListener('click', () => {
+    mobileMenu?.classList.add('hidden');
+    mobileMenu?.classList.remove('flex');
+    document.body.style.overflow = '';
+  });
+</script>

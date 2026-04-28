@@ -1,0 +1,92 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SectionHeading from '../components/ui/SectionHeading.astro';
+import Button from '../components/ui/Button.astro';
+---
+
+<Layout title="The Forge Blog | Jagal Slaught">
+  <!-- Hero Section -->
+  <section class="relative h-[500px] flex items-center justify-center overflow-hidden border-b border-obsidian-lighter">
+    <div class="absolute inset-0 z-0">
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian-carbon via-obsidian-carbon/80 to-transparent"></div>
+    </div>
+    <div class="relative z-10 text-center px-8 pt-[72px]">
+      <span class="font-label-industrial text-crimson-edge tracking-[0.3em] uppercase mb-4 block">KNOWLEDGE BASE</span>
+      <h1 class="font-hero-h1 text-hero-h1 text-white uppercase mb-6 tracking-tight">THE FORGE BLOG</h1>
+      <p class="max-w-2xl mx-auto text-silver-dim text-body-main">Insights, metallurgy, and the relentless pursuit of the perfect edge.</p>
+    </div>
+  </section>
+
+  <!-- Blog Grid -->
+  <main class="max-w-[1280px] mx-auto px-8 py-24">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Article 1 -->
+      <article class="group bg-obsidian-light border border-obsidian-lighter hover:border-crimson-edge transition-all duration-300 flex flex-col">
+        <div class="h-64 overflow-hidden relative">
+          <div class="absolute inset-0 bg-obsidian-lighter flex items-center justify-center">
+            <span class="material-symbols-outlined text-6xl text-obsidian-light">image</span>
+          </div>
+          <span class="absolute top-4 left-4 bg-crimson-edge px-3 py-1 font-label-category text-label-category text-white">METALLURGY</span>
+        </div>
+        <div class="p-8 flex-1 flex flex-col">
+          <div class="flex items-center gap-4 text-silver-dim text-xs font-label-industrial uppercase mb-4">
+            <span>Oct 12, 2026</span>
+            <span class="w-1 h-1 bg-crimson-edge rounded-full"></span>
+            <span>5 Min Read</span>
+          </div>
+          <h2 class="font-product-title text-xl text-white mb-4 group-hover:text-crimson-edge transition-colors">The Truth About Damascus Steel</h2>
+          <p class="text-slate-400 font-body-main mb-8 flex-1 line-clamp-3">Separating myth from reality in modern pattern-welded steels and why edge geometry matters more than the pattern.</p>
+          <a href="#" class="text-crimson-edge font-label-industrial uppercase tracking-widest flex items-center gap-2 hover:text-white transition-colors">
+            READ DISPATCH <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Article 2 -->
+      <article class="group bg-obsidian-light border border-obsidian-lighter hover:border-crimson-edge transition-all duration-300 flex flex-col">
+        <div class="h-64 overflow-hidden relative">
+          <div class="absolute inset-0 bg-obsidian-lighter flex items-center justify-center">
+            <span class="material-symbols-outlined text-6xl text-obsidian-light">image</span>
+          </div>
+          <span class="absolute top-4 left-4 bg-crimson-edge px-3 py-1 font-label-category text-label-category text-white">MAINTENANCE</span>
+        </div>
+        <div class="p-8 flex-1 flex flex-col">
+          <div class="flex items-center gap-4 text-silver-dim text-xs font-label-industrial uppercase mb-4">
+            <span>Sep 28, 2026</span>
+            <span class="w-1 h-1 bg-crimson-edge rounded-full"></span>
+            <span>4 Min Read</span>
+          </div>
+          <h2 class="font-product-title text-xl text-white mb-4 group-hover:text-crimson-edge transition-colors">Carbon Steel Care 101</h2>
+          <p class="text-slate-400 font-body-main mb-8 flex-1 line-clamp-3">How to build a forced patina and protect your high-carbon chef knife from rust in a professional kitchen environment.</p>
+          <a href="#" class="text-crimson-edge font-label-industrial uppercase tracking-widest flex items-center gap-2 hover:text-white transition-colors">
+            READ DISPATCH <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Article 3 -->
+      <article class="group bg-obsidian-light border border-obsidian-lighter hover:border-crimson-edge transition-all duration-300 flex flex-col">
+        <div class="h-64 overflow-hidden relative">
+          <div class="absolute inset-0 bg-obsidian-lighter flex items-center justify-center">
+            <span class="material-symbols-outlined text-6xl text-obsidian-light">image</span>
+          </div>
+          <span class="absolute top-4 left-4 bg-crimson-edge px-3 py-1 font-label-category text-label-category text-white">TECHNIQUE</span>
+        </div>
+        <div class="p-8 flex-1 flex flex-col">
+          <div class="flex items-center gap-4 text-silver-dim text-xs font-label-industrial uppercase mb-4">
+            <span>Sep 15, 2026</span>
+            <span class="w-1 h-1 bg-crimson-edge rounded-full"></span>
+            <span>8 Min Read</span>
+          </div>
+          <h2 class="font-product-title text-xl text-white mb-4 group-hover:text-crimson-edge transition-colors">Whetstone Mastery</h2>
+          <p class="text-slate-400 font-body-main mb-8 flex-1 line-clamp-3">A comprehensive guide to finding the burr and achieving a hair-popping edge using traditional Japanese water stones.</p>
+          <a href="#" class="text-crimson-edge font-label-industrial uppercase tracking-widest flex items-center gap-2 hover:text-white transition-colors">
+            READ DISPATCH <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+</Layout>

@@ -1,0 +1,182 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Button from '../components/ui/Button.astro';
+import SectionHeading from '../components/ui/SectionHeading.astro';
+---
+
+<Layout title="Contact | Jagal Slaught">
+  <!-- Hero Section -->
+  <section class="relative h-[600px] flex items-center justify-center overflow-hidden border-b border-obsidian-lighter">
+    <div class="absolute inset-0 z-0">
+      <img class="w-full h-full object-cover opacity-40 grayscale hover:grayscale-0 transition-all duration-700" alt="Blacksmith striking steel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX0jUzZk_KfMnewC6p7T1wJYhZ-tH7UuRgLVDjrUwPD0HL2PL9T5cLMCaQsaDHMyiUToVrT2ii5R6dwRODR1Ez2t-LW6QLHnmYGc_mNH6qJqIoHfadWbT6D7nQ24ThHjvqv0XgNblzvPLypaQt0cvVxtvJbw3fFck2nccXAtazXPSar5gpovaxa-MRPx3Tmjk32nnk3uaab6zFO7ZQ7TxmNAStxgXAEYBFEjKieY_UbMZKpRgPpLikHkC4NRXWxTgq9E1VHi_50TXl"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian-carbon via-transparent to-transparent"></div>
+    </div>
+    <div class="relative z-10 text-center px-8">
+      <span class="font-label-industrial text-crimson-edge tracking-[0.3em] uppercase mb-4 block">Forged in Fire</span>
+      <h1 class="font-hero-h1 text-hero-h1 text-white uppercase mb-6 tracking-tight">MAKE THE CUT</h1>
+      <p class="max-w-2xl mx-auto text-silver-dim text-body-main">Whether it's a custom commission or a restoration of heritage, the forge is hot. Tell us your vision.</p>
+    </div>
+  </section>
+
+  <!-- WhatsApp CTA -->
+  <section class="bg-crimson-edge py-12 px-8">
+    <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+      <div class="flex items-center gap-6">
+        <span class="material-symbols-outlined text-white text-6xl md:text-8xl" data-icon="chat" style="font-variation-settings: 'FILL' 1;">chat</span>
+        <div>
+          <h2 class="font-section-h2 text-white text-3xl md:text-5xl uppercase font-bold leading-none">Instant Response</h2>
+          <p class="font-label-industrial text-obsidian-carbon tracking-widest uppercase mt-2">Available Mon-Fri 08:00 - 20:00</p>
+        </div>
+      </div>
+      <a class="group flex items-center gap-4 bg-white text-crimson-edge px-10 py-6 rounded-none font-label-industrial text-2xl font-bold tracking-tighter hover:bg-obsidian-carbon hover:text-white transition-all duration-300" href="#">
+        WHATSAPP CHAT
+        <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Grid: Form & Info -->
+  <section class="py-section-py-desktop px-8 max-w-[1280px] mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+      
+      <!-- Info Cards -->
+      <div class="lg:col-span-4 space-y-8">
+        <div class="border border-obsidian-lighter p-8 bg-obsidian-light/30 hover:border-crimson-edge transition-colors duration-500">
+          <div class="flex items-center gap-4 mb-6">
+            <span class="material-symbols-outlined text-crimson-edge" data-icon="location_on">location_on</span>
+            <h3 class="font-label-industrial text-xl tracking-widest uppercase text-white">The Forge</h3>
+          </div>
+          <p class="text-silver-dim text-body-specs leading-relaxed">
+            Unit 14, Industrial Precinct<br/>
+            Solo<br/>
+            Indonesia
+          </p>
+          <div class="mt-8 h-48 w-full grayscale contrast-125 border border-obsidian-lighter overflow-hidden">
+            <img class="w-full h-full object-cover opacity-60" alt="Map" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfXYtKlI-KDIAdS9Rd07ZXkb1TJydfnK2qV8hEH_B3p62K02hWZYAJX_sEgwa0qVfCCbirsw8q52ecILo337uQUUvorIV5z22u7hoWB0LDapIZB8mF-xO8-LIdSqzKKWaiQKjyHyYOLI_U1qSO8YzldDWLs2-Z9okPgADMphGCj4FT0eGoqvXImTybtn5Z3-dzacGNsASg6m3A2OjZeE_VqVCVcwERIdPH400evxhLDBGn1awtWKOxT63M_b_yKPi7yR_9Hoh9cKXd"/>
+          </div>
+        </div>
+
+        <div class="border border-obsidian-lighter p-8 bg-obsidian-light/30">
+          <div class="flex items-center gap-4 mb-6">
+            <span class="material-symbols-outlined text-crimson-edge" data-icon="schedule">schedule</span>
+            <h3 class="font-label-industrial text-xl tracking-widest uppercase text-white">Hours</h3>
+          </div>
+          <ul class="space-y-3 font-body-specs text-silver-dim">
+            <li class="flex justify-between border-b border-obsidian-lighter/30 pb-2"><span>Monday - Friday</span> <span>08:00 - 20:00</span></li>
+            <li class="flex justify-between border-b border-obsidian-lighter/30 pb-2"><span>Saturday</span> <span>10:00 - 16:00</span></li>
+            <li class="flex justify-between text-crimson-light"><span>Sunday</span> <span>Closed (Cooling)</span></li>
+          </ul>
+        </div>
+
+        <div class="border border-obsidian-lighter p-8 bg-obsidian-light/30 group">
+          <div class="flex items-center gap-4 mb-4">
+            <span class="material-symbols-outlined text-crimson-edge" data-icon="mail">mail</span>
+            <h3 class="font-label-industrial text-xl tracking-widest uppercase text-white">Direct Email</h3>
+          </div>
+          <a class="text-white font-product-title text-xl hover:text-crimson-edge transition-colors" href="mailto:forge@jagalslaught.com">forge@jagalslaught.com</a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="lg:col-span-8">
+        <div class="mb-12">
+          <SectionHeading category="" title="Inquiry Form" />
+          <div class="h-1 w-24 bg-crimson-edge mt-[-2rem]"></div>
+        </div>
+        
+        <form class="grid grid-cols-1 md:grid-cols-2 gap-8" onsubmit="event.preventDefault();">
+          <div class="space-y-2">
+            <label class="font-label-industrial text-sm text-slate-400 uppercase tracking-widest">Full Name</label>
+            <input class="w-full bg-obsidian-light border border-obsidian-lighter p-4 text-white focus:ring-0 focus:border-crimson-edge outline-none transition-all crimson-glow" placeholder="John Doe" type="text" required/>
+          </div>
+          <div class="space-y-2">
+            <label class="font-label-industrial text-sm text-slate-400 uppercase tracking-widest">Email Address</label>
+            <input class="w-full bg-obsidian-light border border-obsidian-lighter p-4 text-white focus:ring-0 focus:border-crimson-edge outline-none transition-all crimson-glow" placeholder="john@example.com" type="email" required/>
+          </div>
+          <div class="md:col-span-2 space-y-2">
+            <label class="font-label-industrial text-sm text-slate-400 uppercase tracking-widest">Inquiry Type</label>
+            <select class="w-full bg-obsidian-light border border-obsidian-lighter p-4 text-white focus:ring-0 focus:border-crimson-edge outline-none transition-all">
+              <option>Custom Blade Commission</option>
+              <option>Restoration Service</option>
+              <option>Sharpening Inquiry</option>
+              <option>Wholesale/B2B</option>
+              <option>General Message</option>
+            </select>
+          </div>
+          <div class="md:col-span-2 space-y-2">
+            <label class="font-label-industrial text-sm text-slate-400 uppercase tracking-widest">Message</label>
+            <textarea class="w-full bg-obsidian-light border border-obsidian-lighter p-4 text-white focus:ring-0 focus:border-crimson-edge outline-none transition-all crimson-glow" placeholder="Describe the steel, the edge, and the intent..." rows="6" required></textarea>
+          </div>
+          <div class="md:col-span-2 mt-4">
+            <Button type="submit" variant="primary" class="w-full md:w-auto">Dispatch Message</Button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-section-py-desktop bg-obsidian-light/10 border-t border-obsidian-lighter">
+    <div class="max-w-[800px] mx-auto px-8">
+      <div class="text-center mb-16">
+        <h2 class="font-section-h2 text-white uppercase mb-4">Standard Intel</h2>
+        <p class="font-body-specs text-silver-dim uppercase tracking-widest">Frequent inquiries regarding our process</p>
+      </div>
+      
+      <div class="space-y-0" id="faq-container">
+        <!-- FAQ Item 1 -->
+        <div class="border-b border-obsidian-lighter group">
+          <button class="faq-btn w-full py-8 flex items-center justify-between text-left">
+            <span class="font-product-title text-xl text-white group-hover:text-crimson-edge transition-colors">How long does a custom commission take?</span>
+            <span class="material-symbols-outlined text-crimson-edge group-hover:rotate-45 transition-transform">add</span>
+          </button>
+          <div class="faq-content hidden pb-8 text-silver-dim font-body-main max-w-[700px]">
+            Currently, our lead time for bespoke hand-forged blades is 12-16 weeks. This includes selection of premium carbon steel, heat treatment, and handle stabilization.
+          </div>
+        </div>
+        
+        <!-- FAQ Item 2 -->
+        <div class="border-b border-obsidian-lighter group">
+          <button class="faq-btn w-full py-8 flex items-center justify-between text-left">
+            <span class="font-product-title text-xl text-white group-hover:text-crimson-edge transition-colors">Do you offer global shipping?</span>
+            <span class="material-symbols-outlined text-crimson-edge group-hover:rotate-45 transition-transform">add</span>
+          </button>
+          <div class="faq-content hidden pb-8 text-silver-dim font-body-main max-w-[700px]">
+            Yes. We ship worldwide via secure couriers. Please note that customs regulations for blades vary by country; it is the recipient's responsibility to ensure compliance.
+          </div>
+        </div>
+        
+        <!-- FAQ Item 3 -->
+        <div class="border-b border-obsidian-lighter group">
+          <button class="faq-btn w-full py-8 flex items-center justify-between text-left">
+            <span class="font-product-title text-xl text-white group-hover:text-crimson-edge transition-colors">What steel do you use for chef knives?</span>
+            <span class="material-symbols-outlined text-crimson-edge group-hover:rotate-45 transition-transform">add</span>
+          </button>
+          <div class="faq-content hidden pb-8 text-silver-dim font-body-main max-w-[700px]">
+            We primarily work with high-carbon steels like Aogami Super and 52100 for superior edge retention, alongside stainless Damascus cladding for aesthetic and corrosion resistance.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // FAQ Accordion
+    const faqBtns = document.querySelectorAll('.faq-btn');
+    faqBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.material-symbols-outlined');
+        
+        if (content) {
+          content.classList.toggle('hidden');
+          if (content.classList.contains('hidden')) {
+            if (icon) icon.textContent = 'add';
+          } else {
+            if (icon) icon.textContent = 'remove';
+          }
+        }
+      });
+    });
+  </script>
+</Layout>

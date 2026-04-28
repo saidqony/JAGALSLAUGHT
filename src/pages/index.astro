@@ -1,0 +1,140 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Button from '../components/ui/Button.astro';
+import ProductCard from '../components/ui/ProductCard.astro';
+import SectionHeading from '../components/ui/SectionHeading.astro';
+---
+
+<Layout title="Jagal Slaught | Ditempa Sempurna">
+  <!-- Hero Section -->
+  <header class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+    <div class="absolute inset-0 bg-black/60 z-10"></div>
+    <img alt="Professional handcrafted carbon steel knife in forge" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrn7EPvLQRi9laJE0_OIMF4dnCYuAY7AHwExSy32mi_BpK2fed_46iALT5yrK0c78g5h0zatXpihEXubtmz8XdjF3e7s0TQH0xCiFQf48PQh6iP-uFBxYfpZ-T6pOalNu9WTdNZXhAEIIPCpR4vQN-vdpSFyk96hhHp48XRkxChQSSSwa8u4xO8pshOVJfVJiJxsfPKMc_5pM0ILYSUJZXp6_CEeNkW-FMrqkXQazGO9nmB_VId6WRjKWR_vK_249FcUP5_loFhHMA"/>
+    
+    <div class="relative z-20 max-w-[1280px] mx-auto px-8 text-center">
+      <h1 class="font-hero-h1 text-hero-h1 text-white mb-6 uppercase tracking-wider">DITEMPA SEMPURNA.<br/>TAJAM SELAMANYA.</h1>
+      <p class="text-body-main text-tempered-silver/80 max-w-2xl mx-auto mb-10">Pisau karbon premium, ditempa dengan tangan oleh pengrajin ahli untuk ketahanan tanpa kompromi dan presisi ekstrem di dapur Anda.</p>
+      
+      <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+        <Button href="/contact" variant="primary">
+          <span class="material-symbols-outlined" data-icon="chat">chat</span> CHAT WHATSAPP
+        </Button>
+        <Button href="/pricing" variant="secondary">
+          LIHAT KATALOG
+        </Button>
+      </div>
+    </div>
+    
+    <!-- Bottom gradient fade -->
+    <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-obsidian-carbon to-transparent z-20"></div>
+  </header>
+
+  <!-- Featured Products -->
+  <section class="py-section-py-desktop bg-obsidian-carbon">
+    <div class="max-w-[1280px] mx-auto px-8">
+      <div class="flex justify-between items-end mb-16">
+        <SectionHeading category="KOLEKSI UNGGULAN" title="MASTERPIECE TERKINI" />
+        <div class="hidden md:block pb-16">
+          <a class="group text-tempered-silver font-label-industrial uppercase tracking-widest text-sm flex items-center gap-2" href="/pricing">
+            SEMUA KOLEKSI <span class="material-symbols-outlined transition-transform duration-300 group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <ProductCard 
+          name="GYUTO 210MM"
+          category="CHEF SERIES"
+          imageSrc="https://lh3.googleusercontent.com/aida-public/AB6AXuBOMDruveWQYrN98vGElw3bSG6T2mW0Vxn132RnuxVbeYGLqWe_ZCHYV4S0iM3BdEPcUvdRmy5WuLPmOEQdJ1diu3lVYytxVj5xJBCIFYAImiXvgGXyVjVnTN6HxfrD_fCZJIxzNaf-qfDr2r3JyzTLYzMKTXjhGctLfX5ugHHJ64BQagK_ZNhwX9B_68NLk4sSWoE7jNzxpbBVmCMVlksnxgKA5eNi3vaO2L_6S0YFPvoYecdT2shIBvHKoqOQEUUIhb5kRrhmH4a9"
+          imageAlt="Artisanal Gyuto Chef Knife"
+          specs="Kekerasan 62 HRC. Baja Karbon Tinggi. Gagang Kayu Eboni."
+        />
+        <ProductCard 
+          name="HEAVY CLEAVER"
+          category="BUTCHER SERIES"
+          imageSrc="https://lh3.googleusercontent.com/aida-public/AB6AXuCaeiuVJCn4CBfdlei7TcgPK6XM1ef-r_6yXlnWXN3QCgMHYzftqOOFm1qlcnCgEqBfvGIGW873Vx2uNCuiJaXEh4xazcaGr42I4USMpHfangHleUaVhlIVGipw8kOXh_zJL6lSg10Mm1EnY6R6f-LVlV69wqqlUfqSQEt5uCLas2ICO5r-mCkwnuOgczwy3TIoSmxBN0UdpFamZpW6typRQVo_8j1MG_xvd9xlIcjdBxwozKETPLyNZcZmDd71krfSIhuyxSDOTqEe"
+          imageAlt="Premium Heavy Cleaver"
+          specs="Baja Per Mobil Tempa. Ketajaman Ekstrim. Untuk Tulang Keras."
+        />
+        <ProductCard 
+          name="BONING CURVE"
+          category="SPECIALTY SERIES"
+          imageSrc="https://lh3.googleusercontent.com/aida-public/AB6AXuDqWDWlNrXPqUm3RwEsGMK7BN5Ig3nJ6Re4PllzeFfOSc8uYfWPhk94uTGfX9BIovOD-2xUrNwqRk7gYdzib7dbbY8pmBPdfdPbv8OIoLylV0SEpuSdCC4x84Xd0-iifi1trpB9_xlppOdHTp4G0sAZMTKkrBtPRrY44uZFiU803C9jdO0vCHe4M0O6o8tN7rohNgM9RQNWhQcmaRIl849gQlAuqCbMiJqPeUecxyPcavy67xSrg8TYK8Z1EEp-ytSrFTRc5xGV2_OZ"
+          imageAlt="Custom Boning Knife"
+          specs="Fleksibilitas Menengah. Presisi Trim. Anti Karat Tipe 440C."
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- The Process -->
+  <section class="py-section-py-desktop bg-surface-container-lowest">
+    <div class="max-w-[1280px] mx-auto px-8">
+      <SectionHeading category="FILOSOFI KAMI" title="PROSES PENEMPAAN" align="center" />
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-16 relative">
+        <div class="text-center group">
+          <div class="w-24 h-24 bg-obsidian-light mx-auto mb-8 flex items-center justify-center border border-obsidian-lighter group-hover:border-crimson-edge transition-all duration-300">
+            <span class="material-symbols-outlined text-4xl text-crimson-edge" data-icon="local_fire_department">local_fire_department</span>
+          </div>
+          <h4 class="font-product-title text-xl text-white mb-4 uppercase tracking-widest">1. HEAT</h4>
+          <p class="text-body-specs text-slate-400">Pemanasan baja pada suhu kritis 1000°C untuk mengubah struktur molekul menjadi austenit yang siap dibentuk.</p>
+        </div>
+        <div class="text-center group">
+          <div class="w-24 h-24 bg-obsidian-light mx-auto mb-8 flex items-center justify-center border border-obsidian-lighter group-hover:border-crimson-edge transition-all duration-300">
+            <span class="material-symbols-outlined text-4xl text-crimson-edge" data-icon="construction">construction</span>
+          </div>
+          <h4 class="font-product-title text-xl text-white mb-4 uppercase tracking-widest">2. FORGE</h4>
+          <p class="text-body-specs text-slate-400">Ditempa secara manual ribuan kali untuk merapatkan serat baja, menciptakan ketangguhan yang luar biasa.</p>
+        </div>
+        <div class="text-center group">
+          <div class="w-24 h-24 bg-obsidian-light mx-auto mb-8 flex items-center justify-center border border-obsidian-lighter group-hover:border-crimson-edge transition-all duration-300">
+            <span class="material-symbols-outlined text-4xl text-crimson-edge" data-icon="content_cut">content_cut</span>
+          </div>
+          <h4 class="font-product-title text-xl text-white mb-4 uppercase tracking-widest">3. SHARPEN</h4>
+          <p class="text-body-specs text-slate-400">Pengasahan presisi dengan batu asah alam hingga tingkat ketajaman 'hair-shaving sharp' yang legendaris.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial Section -->
+  <section class="py-section-py-desktop bg-obsidian-carbon border-y border-obsidian-lighter">
+    <div class="max-w-[1280px] mx-auto px-8">
+      <div class="flex flex-col md:flex-row items-center gap-16">
+        <div class="w-full md:w-1/2">
+          <div class="relative">
+            <div class="absolute -top-10 -left-10 text-crimson-edge/20 text-[200px] font-serif leading-none select-none">“</div>
+            <blockquote class="relative z-10">
+              <p class="font-section-h2 text-white italic leading-relaxed mb-8">
+                "Di dapur profesional, pisau bukan sekadar alat, ia adalah perpanjangan tangan. Jagal Slaught memberikan keseimbangan dan ketajaman yang belum pernah saya temukan sebelumnya."
+              </p>
+              <cite class="not-italic flex items-center gap-4">
+                <div class="w-16 h-px bg-crimson-edge"></div>
+                <div>
+                  <span class="block text-white font-label-industrial uppercase tracking-widest">Chef Arif Wijaya</span>
+                  <span class="block text-silver-dim text-sm uppercase">Executive Chef, The Grand Forge</span>
+                </div>
+              </cite>
+            </blockquote>
+          </div>
+        </div>
+        <div class="w-full md:w-1/2">
+          <div class="aspect-square border-8 border-obsidian-light shadow-2xl relative overflow-hidden">
+            <img alt="Professional Chef inspecting a handcrafted knife" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBArLCkDUBRF-4Z0Gc1dz6Y-R5tWRWeORttlQ4DzrDWH7a3TTDzGhshd66Wq06q2oWIhbnFETLZ5qH34aBORSl7ExyFhgkLESuj80ucyADR76T6wRxhHTkwsJ3K8RPqXquCauXXole1ZpJiWY_2KFfOObBajW0jPtRsLFSxXWPixy00CS39edSuCOORh-vCCBeRKVzi2uhVnZvlFmJlzpHxTylRVlMMGYXglnR3T-QNdZKawRYn8ENB6M8hysnVPWzzD6hd_C99q_vU"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-24 bg-gradient-to-b from-obsidian-carbon to-crimson-dark/20 text-center">
+    <div class="max-w-[1280px] mx-auto px-8">
+      <h2 class="font-hero-h1 text-section-h2 text-white mb-10 uppercase tracking-widest max-w-4xl mx-auto">SIAP MENINGKATKAN PENGALAMAN MEMOTONG ANDA?</h2>
+      <Button href="/contact" variant="primary">
+        <span class="material-symbols-outlined" data-icon="chat">chat</span> PESAN VIA WHATSAPP
+      </Button>
+    </div>
+  </section>
+</Layout>

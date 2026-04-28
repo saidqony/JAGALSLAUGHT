@@ -1,0 +1,30 @@
+---
+// ProductCard.astro
+interface Props {
+  name: string;
+  category: string;
+  imageSrc: string;
+  imageAlt: string;
+  specs: string;
+  href?: string;
+}
+
+const { name, category, imageSrc, imageAlt, specs, href = "/pricing" } = Astro.props;
+---
+
+<a href={href} class="group border border-obsidian-lighter bg-obsidian-light/30 transition-all duration-500 hover:border-crimson-edge crimson-glow block">
+  <div class="aspect-[4/5] overflow-hidden">
+    <img 
+      alt={imageAlt} 
+      class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
+      src={imageSrc}
+      loading="lazy"
+    />
+  </div>
+  <div class="p-8 border-t border-obsidian-lighter">
+    <span class="font-label-category text-label-category text-silver-dim uppercase">{category}</span>
+    <h3 class="font-product-title text-product-title text-white mt-2 mb-4">{name}</h3>
+    <div class="h-px bg-obsidian-lighter w-full mb-6"></div>
+    <p class="text-body-specs text-silver-dim">{specs}</p>
+  </div>
+</a>

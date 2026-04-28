@@ -1,0 +1,238 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ProductCard from '../components/ui/ProductCard.astro';
+import Button from '../components/ui/Button.astro';
+---
+
+<Layout title="The Arsenal | Jagal Slaught">
+  <!-- Hero Section -->
+  <header class="relative h-[600px] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img class="w-full h-full object-cover opacity-40 grayscale" alt="Close up of forged steel blade" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr9504fCh29_oQyjhX-1itYLLQ9vHv9CLt1aZT_BPUObXzxB9dXiQdfwFfDCMFdEPavjBRl665nT1AlLjjiduDIeRdye5VwknZe3IjsxwG_y1g52gOmQWVftA2AFiVysCA2QvBkg4M9a_Ub4me_8UdHLY78ks-NOAdUgdUZq4IaOyVneMTqGunCwqFKqsG1mkwZV636kqReoa9sfUDM8zFbxKl4VJO2pJCUuHUq4rLthOGzwOuPKwG3ToEkbgFpPK_HfMAplbS0-6a"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian-carbon via-transparent to-transparent"></div>
+    </div>
+    <div class="relative z-10 text-center px-4">
+      <h1 class="font-hero-h1 text-hero-h1 text-white uppercase mb-4">THE ARSENAL</h1>
+      <p class="text-silver-dim font-label-industrial tracking-[0.3em] uppercase max-w-2xl mx-auto">Engineered Precision. Forged Endurance. Professional Grade.</p>
+    </div>
+  </header>
+
+  <!-- Filter Bar -->
+  <section class="sticky top-[72px] z-40 bg-obsidian-carbon/95 backdrop-blur-md border-b border-obsidian-lighter py-6">
+    <div class="max-w-[1280px] mx-auto px-8 flex flex-wrap items-center justify-between gap-6">
+      <div class="flex gap-4 overflow-x-auto pb-2 md:pb-0 no-scrollbar">
+        <button class="px-6 py-2 bg-primary-container text-white font-label-industrial text-label-industrial tracking-widest hover:bg-crimson-dark transition-colors">ALL</button>
+        <button class="px-6 py-2 border border-obsidian-lighter text-silver-dim font-label-industrial text-label-industrial tracking-widest hover:border-crimson-edge hover:text-white transition-all">CHEF</button>
+        <button class="px-6 py-2 border border-obsidian-lighter text-silver-dim font-label-industrial text-label-industrial tracking-widest hover:border-crimson-edge hover:text-white transition-all">BUTCHER</button>
+        <button class="px-6 py-2 border border-obsidian-lighter text-silver-dim font-label-industrial text-label-industrial tracking-widest hover:border-crimson-edge hover:text-white transition-all">BONING</button>
+      </div>
+      <div class="flex items-center gap-2 text-silver-dim font-label-industrial text-xs tracking-widest">
+        <span class="material-symbols-outlined text-sm" data-icon="sort">sort</span>
+        SORT BY: PERFORMANCE
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Grid -->
+  <main class="max-w-[1280px] mx-auto px-8 py-24">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Custom Product Card for Pricing page with more details -->
+      <div class="group bg-obsidian-light border border-obsidian-lighter hover:border-crimson-edge transition-all duration-300">
+        <div class="h-64 overflow-hidden relative">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Heavy duty butcher knife" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz9nODB38CODyuPcbpmDSykNdpJPkYWmhHSEi2X8xPiLS4ALNsWEi-O1DnWWrW9WMQDAlXSODRFt60VBpBhJFe-d7LGbG_H608CSiMGLLUyZdSvsKn31NySOeoYZkTH6l_FYBxgcaKTiDVtlV8nurSLJ-lFiqaC795Xrgvw617xdqLjI-NLeoIDlmW0nhEKfX_tayqqu9y5_JbaBoh3mTPpqvTArDWMIwG7joK7XYyOd_Lr0dDy0qfWnGuRoNpF3C-27XU0jayHsC9"/>
+          <span class="absolute top-4 left-4 bg-crimson-edge px-3 py-1 font-label-category text-label-category text-white">BUTCHER</span>
+        </div>
+        <div class="p-6">
+          <h3 class="font-product-title text-product-title text-white mb-4">THE EXECUTOR</h3>
+          <div class="space-y-2 mb-6">
+            <div class="flex justify-between border-b border-obsidian-lighter pb-1">
+              <span class="font-label-industrial text-silver-dim text-[10px]">STEEL TYPE</span>
+              <span class="font-body-specs text-body-specs text-white">AEB-L STAINLESS</span>
+            </div>
+            <div class="flex justify-between border-b border-obsidian-lighter pb-1">
+              <span class="font-label-industrial text-silver-dim text-[10px]">HARDNESS</span>
+              <span class="font-body-specs text-body-specs text-white">62 HRC</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="font-label-industrial text-silver-dim text-[10px]">BLADE LENGTH</span>
+              <span class="font-body-specs text-body-specs text-white">10.5 IN</span>
+            </div>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-label-industrial text-lg text-white">$345.00</span>
+            <Button href="/contact?buy=the-executor" variant="primary" class="!px-3 !py-2">
+              <span class="material-symbols-outlined text-white" data-icon="add_shopping_cart">add_shopping_cart</span>
+            </Button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="group bg-obsidian-light border border-obsidian-lighter hover:border-crimson-edge transition-all duration-300">
+        <div class="h-64 overflow-hidden relative">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Chef knife with Damascus steel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR_Sg3G0ELPsw69xqb0ly2_go6yN5e0rMH0iXNcmZihamkSOk8NWqXthehKyGD2PKUfQnrIHW0oHLEh40gv_c1jd_Kyaqi8PDIkkDtr1ra_Ffa5gH_os1DojjCAZZ93VHyPIauip3hP-uCrO9PCd14TJdasmaNv-jYUuMFuefHhZTDDZWtsO1yz-B0ut5ksfPFkB_Ra7WWAP4joVd6aS3Pv47ciPMQ0Jso02k4ZXZp6Fp41Z8Q1T80usGYTi__tZii6uXfcDyMQquC"/>
+          <span class="absolute top-4 left-4 bg-crimson-edge px-3 py-1 font-label-category text-label-category text-white">CHEF</span>
+        </div>
+        <div class="p-6">
+          <h3 class="font-product-title text-product-title text-white mb-4">K-BLADE 01</h3>
+          <div class="space-y-2 mb-6">
+            <div class="flex justify-between border-b border-obsidian-lighter pb-1">
+              <span class="font-label-industrial text-silver-dim text-[10px]">STEEL TYPE</span>
+              <span class="font-body-specs text-body-specs text-white">VG-10 CORE</span>
+            </div>
+            <div class="flex justify-between border-b border-obsidian-lighter pb-1">
+              <span class="font-label-industrial text-silver-dim text-[10px]">HARDNESS</span>
+              <span class="font-body-specs text-body-specs text-white">60 HRC</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="font-label-industrial text-silver-dim text-[10px]">BLADE LENGTH</span>
+              <span class="font-body-specs text-body-specs text-white">8.0 IN</span>
+            </div>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-label-industrial text-lg text-white">$285.00</span>
+            <Button href="/contact?buy=k-blade-01" variant="primary" class="!px-3 !py-2">
+              <span class="material-symbols-outlined text-white" data-icon="add_shopping_cart">add_shopping_cart</span>
+            </Button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="group bg-obsidian-light border border-obsidian-lighter hover:border-crimson-edge transition-all duration-300">
+        <div class="h-64 overflow-hidden relative">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Slender boning knife" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhkWgcp3Aa_yAjAfhiITxRlZYYNaWQC8i6vzUPmCM1zB1t4whmecsa6ZRBIbVBM2uEFGpG5HY_JvmGHoWkoLDnHMTHbxBYUM2Q2IdBa2eQClYc2bLLZYF4FipuoqtWU95tWgxah81mMPhKF42BG2ugU7HhIciOkVnhuLRSkAceCumAY3wdcz5vs2BdHIIXEx0MqXFwNR2RSVgODltjZXk_kD0Knc2Sv6aTLFbcsS8QP1KfhlOoNVjLUz6h1VA2F4Ssg4SfW7RR90gO"/>
+          <span class="absolute top-4 left-4 bg-crimson-edge px-3 py-1 font-label-category text-label-category text-white">BONING</span>
+        </div>
+        <div class="p-6">
+          <h3 class="font-product-title text-product-title text-white mb-4">THE NEEDLE</h3>
+          <div class="space-y-2 mb-6">
+            <div class="flex justify-between border-b border-obsidian-lighter pb-1">
+              <span class="font-label-industrial text-silver-dim text-[10px]">STEEL TYPE</span>
+              <span class="font-body-specs text-body-specs text-white">80CRV2</span>
+            </div>
+            <div class="flex justify-between border-b border-obsidian-lighter pb-1">
+              <span class="font-label-industrial text-silver-dim text-[10px]">HARDNESS</span>
+              <span class="font-body-specs text-body-specs text-white">59 HRC</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="font-label-industrial text-silver-dim text-[10px]">BLADE LENGTH</span>
+              <span class="font-body-specs text-body-specs text-white">6.0 IN</span>
+            </div>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-label-industrial text-lg text-white">$195.00</span>
+            <Button href="/contact?buy=the-needle" variant="primary" class="!px-3 !py-2">
+              <span class="material-symbols-outlined text-white" data-icon="add_shopping_cart">add_shopping_cart</span>
+            </Button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="group bg-obsidian-light border border-obsidian-lighter hover:border-crimson-edge transition-all duration-300">
+        <div class="h-64 overflow-hidden relative">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Heavy cleaver" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEPhGGs1k73QUkvs2xc9sY1r3o8ntV4yHk1Hrc7Qfdrb9lP2sUklAura4OJc7DFcDdhPeiNV-ES5ctWsDsr3j2wjnIQCLZ6RMieDKiaKDMg9KTB2RGiR3OgxDPRWmTYCOnAeCfj1B7aETcYaqPno4H-c9lw5CFXJm9Bl5p_bzrB8OWSMU0Mb743xaZ7bJYg9h0SriYYPZqYDtfsOpPYp-DF1JZSo3Pfxc-FatcvopR5vtg7TCOMplPzX_fyycnb_w52rw5Za4mrWYj"/>
+          <span class="absolute top-4 left-4 bg-crimson-edge px-3 py-1 font-label-category text-label-category text-white">BUTCHER</span>
+        </div>
+        <div class="p-6">
+          <h3 class="font-product-title text-product-title text-white mb-4">SLAB MASTER</h3>
+          <div class="space-y-2 mb-6">
+            <div class="flex justify-between border-b border-obsidian-lighter pb-1">
+              <span class="font-label-industrial text-silver-dim text-[10px]">STEEL TYPE</span>
+              <span class="font-body-specs text-body-specs text-white">D2 TOOL STEEL</span>
+            </div>
+            <div class="flex justify-between border-b border-obsidian-lighter pb-1">
+              <span class="font-label-industrial text-silver-dim text-[10px]">HARDNESS</span>
+              <span class="font-body-specs text-body-specs text-white">63 HRC</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="font-label-industrial text-silver-dim text-[10px]">BLADE LENGTH</span>
+              <span class="font-body-specs text-body-specs text-white">9.0 IN</span>
+            </div>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-label-industrial text-lg text-white">$410.00</span>
+            <Button href="/contact?buy=slab-master" variant="primary" class="!px-3 !py-2">
+              <span class="material-symbols-outlined text-white" data-icon="add_shopping_cart">add_shopping_cart</span>
+            </Button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Bundle Sets Section -->
+  <section class="bg-obsidian-carbon py-24 border-y border-obsidian-lighter">
+    <div class="max-w-[1280px] mx-auto px-8">
+      <div class="text-center mb-16">
+        <h2 class="font-section-h2 text-section-h2 text-white uppercase mb-4">STRATEGIC BUNDLES</h2>
+        <p class="font-body-main text-silver-dim max-w-xl mx-auto">Equip your station with coordinated excellence. Each bundle is curated for professional workflow efficiency.</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Slaughter Set -->
+        <div class="relative bg-obsidian-light border border-obsidian-lighter p-10 flex flex-col items-center text-center">
+          <div class="absolute -top-4 bg-obsidian-lighter px-4 py-1 font-label-industrial text-xs tracking-widest text-silver-dim border border-obsidian-lighter">ESSENTIAL</div>
+          <div class="mb-8 w-full h-48 overflow-hidden">
+            <img class="w-full h-full object-cover" alt="Slaughter set knives" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNGun-1pOanpnEND1YG0xUFnSMGSm7hW_6QyLVZZLIH5NEsapi35vcDypnfRXS9HwdQEzvB1LCGQIZz4gGrhRWLKVaupZpKjNHI7Ifx4hy0o7LYXURFT4wOUnZN3n2guXNC84VP-xxhHepYAXPkB-oMAqsE61X63JcP3FU-GBNabkFTnIPOebEnKaMGA-jrTOx6AEm2BjibaT518NKcHUBo82-J7v_4_akJmX0sgrgkzNNkDw4yaK_2rUT5BNwcK1ZEmhSNH-70po3"/>
+          </div>
+          <h3 class="font-product-title text-2xl text-white mb-2">SLAUGHTER SET</h3>
+          <p class="font-label-industrial text-crimson-light mb-8">SAVE 15%</p>
+          <ul class="space-y-4 font-body-specs text-silver-dim mb-10 w-full">
+            <li class="border-b border-obsidian-lighter/30 pb-2">The Executor (10.5")</li>
+            <li class="border-b border-obsidian-lighter/30 pb-2">The Needle (6")</li>
+            <li class="border-b border-obsidian-lighter/30 pb-2">Leather Tool Roll</li>
+            <li class="border-b border-obsidian-lighter/30 pb-2">Diamond Honing Rod</li>
+          </ul>
+          <div class="mt-auto w-full">
+            <div class="text-3xl font-product-title text-white mb-6">$495.00</div>
+            <Button href="/contact?buy=slaughter-set" variant="secondary" class="w-full">PROCURE SET</Button>
+          </div>
+        </div>
+
+        <!-- Chef Set -->
+        <div class="relative bg-obsidian-carbon border-2 border-crimson-edge p-10 flex flex-col items-center text-center scale-105 shadow-[0_0_30px_rgba(200,16,46,0.15)] z-10">
+          <div class="absolute -top-4 bg-crimson-edge px-4 py-1 font-label-industrial text-xs tracking-widest text-white">MOST WANTED</div>
+          <div class="mb-8 w-full h-48 overflow-hidden">
+            <img class="w-full h-full object-cover" alt="Master chef set" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWeV3jIEuZRstZGX-k_tkQP5mqO_qLGjiM4XjXbl6eSF67DZ3z9vXraJ4N0YRoXnntIQ0zVrC1PhEW0UQl5Cj4BxKRvodT9K3FYN8pKw9M8vp5rELIOTo7iX5MqvwUEmx-KVwkoYIBaqzcsXzP47AX0N89I4-PXHrN4MAPpD1kt3fr577vBeX2-_-BUOO5aYpYl1daeXMJ5Ku7UbJPD7Sk0Mxmzw4VblROZzcI-a3PUkEDbZQ7eIXAh-v8yqSSuXTNB8lqYhPwSJGf"/>
+          </div>
+          <h3 class="font-product-title text-2xl text-white mb-2">MASTER CHEF</h3>
+          <p class="font-label-industrial text-crimson-light mb-8">SAVE 20%</p>
+          <ul class="space-y-4 font-body-specs text-silver-dim mb-10 w-full">
+            <li class="border-b border-obsidian-lighter/30 pb-2">K-Blade 01 (8")</li>
+            <li class="border-b border-obsidian-lighter/30 pb-2">Petty Knife (5")</li>
+            <li class="border-b border-obsidian-lighter/30 pb-2">Custom Magnetic Block</li>
+            <li class="border-b border-obsidian-lighter/30 pb-2">Blade Oil & Care Kit</li>
+          </ul>
+          <div class="mt-auto w-full">
+            <div class="text-3xl font-product-title text-white mb-6">$620.00</div>
+            <Button href="/contact?buy=master-chef" variant="primary" class="w-full">PROCURE SET</Button>
+          </div>
+        </div>
+
+        <!-- Complete Arsenal -->
+        <div class="relative bg-obsidian-light border border-obsidian-lighter p-10 flex flex-col items-center text-center">
+          <div class="absolute -top-4 bg-obsidian-lighter px-4 py-1 font-label-industrial text-xs tracking-widest text-silver-dim border border-obsidian-lighter">ULTIMATE</div>
+          <div class="mb-8 w-full h-48 overflow-hidden">
+            <img class="w-full h-full object-cover" alt="Total arsenal knife collection" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH9zXEKXe0DuEbXRu7X4W-0Opj-2okEeWDbLT7iolIWL9xBVjL8fPJqSTEl2tDNutN7HBOF5XogMyBW0UGJZUZRBqNfKq6JdEJRPMVmNXF2sigt7AdkBtq7zRPWzAZjXu07qpcxS1NGK9bIRRjhJGboza8IGBgBda3u_ST57tGMRAhXOseiB_y9iRP8hDLTi_S8sA60V1dfFxl4r2r393BzqlY5nzJjTiAiwKsfwwyOsxlNdC2-MqQop2b3gj0tehve9U_6IzUFGaC"/>
+          </div>
+          <h3 class="font-product-title text-2xl text-white mb-2">TOTAL ARSENAL</h3>
+          <p class="font-label-industrial text-crimson-light mb-8">SAVE 25%</p>
+          <ul class="space-y-4 font-body-specs text-silver-dim mb-10 w-full">
+            <li class="border-b border-obsidian-lighter/30 pb-2">6 Precision Blades</li>
+            <li class="border-b border-obsidian-lighter/30 pb-2">Professional Apron</li>
+            <li class="border-b border-obsidian-lighter/30 pb-2">Honing & Sharpening Kit</li>
+            <li class="border-b border-obsidian-lighter/30 pb-2">Obsidian Display Case</li>
+          </ul>
+          <div class="mt-auto w-full">
+            <div class="text-3xl font-product-title text-white mb-6">$1,250.00</div>
+            <Button href="/contact?buy=total-arsenal" variant="secondary" class="w-full">PROCURE SET</Button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

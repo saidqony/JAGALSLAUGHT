@@ -1,0 +1,15 @@
+---
+// SectionHeading.astro
+interface Props {
+  category: string;
+  title: string;
+  align?: 'left' | 'center';
+}
+
+const { category, title, align = 'left' } = Astro.props;
+---
+
+<div class={`mb-16 ${align === 'center' ? 'text-center' : ''}`}>
+  <span class="font-label-category text-label-category text-crimson-edge mb-2 block uppercase">{category}</span>
+  <h2 class="font-section-h2 text-section-h2 text-white">{title}</h2>
+</div>
